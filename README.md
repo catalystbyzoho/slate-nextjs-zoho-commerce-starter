@@ -34,3 +34,7 @@ Connect your repository in Catalyst Console → **Slate**. Use Node.js 22, `npm 
 
 - With a development store, confirm that the documented OAuth scopes support catalog and order reads. Test both COD and SecurePay. A receipt shows order details only when Zoho returns the matching order or checkout identifier; if SecurePay cannot supply that association, the page shows a generic checkout return. Verify that a separate browser session cannot see the details.
 - Store OAuth credentials and `SESSION_SECRET` only in server-side settings. Never commit `.env.local`, `.catalystrc`, or `catalyst.json`; the tracked `.catalyst/slate-config.toml` contains shared build settings. See the [security policy](SECURITY.md).
+
+## License
+
+This template is licensed under the Apache License 2.0. See [LICENSE](LICENSE).
